@@ -31,6 +31,15 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 314,
+       "src/m4/host/pk_host_cfg.c:code": 136,
+       "src/m4/host/pk_host_fx.c:code": 40,
+       "src/m4/host/pk_host_fx_defaults.c:code": 28,
+       "kiteless/perkons-re-mods:fx-freeze/src/m4/fx_freeze.c:code": 696,
+       "m4host:gen/pk_host_gen.c:code": 176,
+       "m4host:gen/pk_host_chains.c:code": 468
+      },
       "main": {
        "src/m4/host/pk_host_fx.c:.bss.pk_fx_buf": 32768,
        "kiteless/perkons-re-mods:fx-freeze/src/m4/fx_freeze.c:.bss.release": 4,
@@ -72,6 +81,16 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 310,
+       "src/m4/host/pk_host_cfg.c:code": 136,
+       "src/m4/host/pk_host_fx.c:code": 40,
+       "src/m4/host/pk_host_fx_defaults.c:code": 28,
+       "kiteless/perkons-re-mods:fx-reverb/src/m4/fx_reverb.c:code": 1612,
+       "m4host:gen/pk_host_gen.c:code": 184,
+       "m4host:gen/pk_host_chains.c:code": 468,
+       "kiteless/perkons-re-mods:fx-reverb/src/m4/reverb.c:code": 968
+      },
       "main": {
        "src/m4/host/pk_host_fx.c:.bss.pk_fx_buf": 32768,
        "kiteless/perkons-re-mods:fx-reverb/src/m4/fx_reverb.c:.bss.int_i": 4,
@@ -125,6 +144,14 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 318,
+       "src/m4/host/pk_host_cfg.c:code": 136,
+       "kiteless/perkons-re-mods:off-grid/src/m4/record.c:code": 678,
+       "kiteless/perkons-re-mods:off-grid/src/m4/tempo_edit.c:code": 1146,
+       "m4host:gen/pk_host_gen.c:code": 204,
+       "m4host:gen/pk_host_chains.c:code": 632
+      },
       "store": {
        "kiteless/perkons-re-mods:off-grid/src/m4/record.c:.pk_axi": 4,
        "kiteless/perkons-re-mods:off-grid/src/m4/tempo_edit.c:.pk_axi": 16
@@ -159,6 +186,13 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 309,
+       "src/m4/host/pk_host_cfg.c:code": 136,
+       "kiteless/perkons-re-mods:pattern-bpm/src/m4/pattern_bpm.c:code": 176,
+       "m4host:gen/pk_host_gen.c:code": 176,
+       "m4host:gen/pk_host_chains.c:code": 492
+      },
       "store": {
        "kiteless/perkons-re-mods:pattern-bpm/src/m4/pattern_bpm.c:.pk_axi": 132
       }
@@ -207,6 +241,11 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 298,
+       "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:code": 1740,
+       "m4host:gen/pk_host_chains.c:code": 1112
+      },
       "main": {
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.turning": 1,
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.anchor_keys": 3,
@@ -272,6 +311,17 @@
    "memory": {
     "v1.3.0": {
      "ram": {
+      "m7code": {
+       "kiteless/perkons-re-mods:voice-step-sampler/src/m7/step_sampler.c:code": 2604,
+       "src/m7/voicemap/voice_map.c:code": 1356
+      },
+      "m4code": {
+       "src/m4/host/pk_host.c:code": 342,
+       "kiteless/perkons-re-mods:voice-step-sampler/src/m4/ss_m4.c:code": 3788,
+       "kiteless/perkons-re-mods:voice-step-sampler/src/m4/ss_page.c:code": 880,
+       "m4host:gen/pk_host_gen.c:code": 208,
+       "m4host:gen/pk_host_chains.c:code": 524
+      },
       "main": {
        "kiteless/perkons-re-mods:voice-step-sampler/src/m4/ss_m4.c:.bss.pk_ss_step_sample": 4096,
        "kiteless/perkons-re-mods:voice-step-sampler/src/m4/ss_m4.c:.bss.pk_ss_kit_sample": 256,
@@ -303,6 +353,45 @@
    }
   },
   {
+   "id": "voice-stone",
+   "dir": "voice-stone",
+   "title": "STONE",
+   "summary": "FIFTHS PAD THROUGH A GRITTY TAPE DELAY LOCKED TO TEMPO. PARAM1 HARMONICS, PARAM2 TAPE BLOOM. TOP SWITCH VOICING, BOTTOM DELAY TIME.",
+   "readme": "voice-stone/README.md",
+   "patches": [
+    "voice_stone"
+   ],
+   "code": "st",
+   "kind": "voice",
+   "requires": [],
+   "conflicts": [],
+   "target": "1.3.0",
+   "controls": [],
+   "memory": {
+    "v1.3.0": {
+     "ram": {
+      "voice": {
+       "kiteless/perkons-re-mods:voice-stone/src/m7/stone.c:.bss.st_bpm": 4
+      },
+      "m7code": {
+       "kiteless/perkons-re-mods:voice-stone/src/m7/stone.c:code": 3712,
+       "src/m7/voicemap/voice_map.c:code": 1356,
+       "m7host:gen/pk7_host_gen.c:code": 36
+      },
+      "m4code": {
+       "kiteless/perkons-re-mods:voice-stone/src/m4/stone_m4.c:code": 124,
+       "m4host:gen/pk_host_chains.c:code": 364
+      },
+      "main": {
+       "kiteless/perkons-re-mods:voice-stone/src/m4/stone_m4.c:.bss.sent": 4
+      }
+     },
+     "takeovers": {},
+     "borrows": {}
+    }
+   }
+  },
+  {
    "id": "voice-zibens",
    "dir": "voice-zibens",
    "title": "Zibens",
@@ -319,7 +408,12 @@
    "controls": [],
    "memory": {
     "v1.3.0": {
-     "ram": {},
+     "ram": {
+      "m7code": {
+       "kiteless/perkons-re-mods:voice-zibens/src/m7/zibens.c:code": 2444,
+       "src/m7/voicemap/voice_map.c:code": 1356
+      }
+     },
      "takeovers": {},
      "borrows": {}
     }
