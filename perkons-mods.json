@@ -243,8 +243,8 @@
      "ram": {
       "m4code": {
        "src/m4/host/pk_host.c:code": 298,
-       "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:code": 1740,
-       "m4host:gen/pk_host_chains.c:code": 1112
+       "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:code": 2524,
+       "m4host:gen/pk_host_chains.c:code": 1188
       },
       "main": {
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.turning": 1,
@@ -257,6 +257,9 @@
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.knob": 48,
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.wavetable": 48,
        "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.bss.lfo": 192
+      },
+      "store": {
+       "kiteless/perkons-re-mods:per-track-lfo/src/m4/per_track_lfo.c:.pk_axi": 2112
       }
      },
      "takeovers": {},
